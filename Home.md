@@ -10,6 +10,7 @@
 * Los screenshot pueden ser muy aleatorios, y repetidos
 * Se caracteriza por ser mucho más veloz que cypress
 
+## Antes de modificar los scrips para realizar los screenshots
 * Es rápido a la hora de ejecutar en comparación de cypress. 
 * Utiliza como base web drive IO lo que permite realizar búsqueda en internet para ayudarse a resolver situaciones de selectores.
 * Los códigos de escenarios de prueba se crean con mayor facilidad que en cypress.
