@@ -6,9 +6,10 @@
 
 ### Kraken - Pro
 * Automaticamente este toman los screenshot
+* Se caracteriza por ser mucho más veloz que cypress, y se puede ejecutar pruebas simultáneamente (Depende del procesador de tu máquina)
 ### Kraken - contra
 * Los screenshot pueden ser muy aleatorios, y repetidos
-* Se caracteriza por ser mucho más veloz que cypress
+
 
 ## Antes de modificar los scrips para realizar los screenshots
 * Es rápido a la hora de ejecutar en comparación de cypress. 
