@@ -1,3 +1,6 @@
+## Después de modificar los scrips para realizar los screenshots
+* Cypress- pro
+* Cypress - contra 
 ## Kraken - Pro
 
 * Es rápido a la hora de ejecutar en comparación de cypress. 
