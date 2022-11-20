@@ -1,3 +1,9 @@
+## Resemble 
+### Pro
+* La configuración fue sencilla
+* El código base fue entendible 
+### Contra 
+
 ## Después de modificar los scrips para realizar los screenshots 
 ### Cypress- pro
 * Se puede ser muy espcifico a la hora de tomar los screenshot
