@@ -4,20 +4,20 @@
 * El código base fue entendible 
 ### Contra 
 
-## Después de modificar los scrips para realizar los screenshots 
+## Después de modificar los scripts para realizar los screenshots 
 ### Cypress- pro
-* Se puede ser muy espcifico a la hora de tomar los screenshot
+* Se puede ser muy especifico a la hora de tomar los screenshot
 ### Cypress - contra 
 * Si inicialmente de escribir las pruebas no se tiene en cuenta esto, se debe realizar grandes modificaciones de código
 
 ### Kraken - Pro
-* Automaticamente este toman los screenshot
+* Automáticamente se toman los screenshot
 * Se caracteriza por ser mucho más veloz que cypress, y se puede ejecutar pruebas simultáneamente (Depende del procesador de tu máquina)
 ### Kraken - contra
 * Los screenshot pueden ser muy aleatorios, y repetidos
 
 
-## Antes de modificar los scrips para realizar los screenshots
+## Antes de modificar los scripts para realizar los screenshots
 * Es rápido a la hora de ejecutar en comparación de cypress. 
 * Utiliza como base web drive IO lo que permite realizar búsqueda en internet para ayudarse a resolver situaciones de selectores.
 * Los códigos de escenarios de prueba se crean con mayor facilidad que en cypress.
