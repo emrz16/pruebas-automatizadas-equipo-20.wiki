@@ -2,7 +2,10 @@
 ### Pro
 * La configuración fue sencilla
 * El código base fue entendible 
+* Nos puede dar unas métricas al realizar las comparaciones por imágenes
+ 
 ### Contra 
+* Los resultados arrojados pueden ser ambiguos, ya que las imágenes se superponen para visualizar las diferencias.
 
 ## Después de modificar los scripts para realizar los screenshots 
 ### Cypress- pro
