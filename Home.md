@@ -11,6 +11,16 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/Edz
 ### Contra 
 * Los resultados arrojados pueden ser ambiguos, ya que las imágenes se superponen para visualizar las diferencias.
 
+## Backstop.js 
+### Pro
+* Ejecución rápida
+* Fácil de configurar
+* Se pueden hallar diferencias entre imágenes con buena exactitud
+ 
+### Contra 
+* El proceso puede variar según la herramienta a utilizar.
+
+
 ## Después de modificar los scripts para realizar los screenshots 
 ### Cypress- pro
 * Se puede ser muy especifico a la hora de tomar los screenshot
