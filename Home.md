@@ -1,3 +1,7 @@
+## Video:
+
+https://uniandes-my.sharepoint.com/:v:/g/personal/m_guapacha_uniandes_edu_co/EdzREhZfBc9IjfwBlPuff_IBE40qF2NAXRy9vBsd8cs8NA?e=od4kuP
+
 ## Resemble 
 ### Pro
 * La configuración fue sencilla
