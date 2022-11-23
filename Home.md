@@ -1,6 +1,5 @@
-Ingrantes:
 
-| Integrante  |
+| Integrantes  |
 | ------------- |
 |Emmanuel Rodriguez |
 | Daniel Busto | 
