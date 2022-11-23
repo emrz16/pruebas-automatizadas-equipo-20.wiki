@@ -1,1 +1,8 @@
-Welcome to the pruebas-automatizadas-equipo-20 wiki!
+Ingrantes:
+
+| Integrante  |
+| ------------- | ------------- |
+|Emmanuel Rodriguez |
+| Daniel Busto | 
+| Cristina Guapacha | 
+| Julieth Quinchia |
