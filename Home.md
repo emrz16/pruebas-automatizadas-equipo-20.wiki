@@ -2,6 +2,6 @@
 | Integrantes  |
 | ------------- |
 |Emmanuel Rodriguez |
-| Daniel Busto | 
+| Daniel Bustos | 
 | Cristina Guapacha | 
 | Julieth Quinchia |
