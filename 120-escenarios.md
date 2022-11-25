@@ -26,11 +26,7 @@
 |19|*Crear una página y modificar facebook card, modificar title con menos de 300 caracteres y description con menos de 300 caracteres:*** Realizar login de la aplicación, clic en Page en el menú de la izquierda, clic en new Page, ingresar title y body correctamente, clic en setting, clic en Facebook card, ingresar title correcto con menos de 300 caracteres e ingresar description con menos de 255 caracteres y publicar correctamente||
 
 |20|*Crear una página y modificar facebook card, modificar title con mas de 300 caratcteres y description con menos de 300 caracteres:*** Realizar login de la aplicación, clic en Page en el menú de la izquierda, clic en new Page, ingresar title y body correctamente, clic en setting, clic en Facebook card, ingresar title correcto con mas de 300 caracteres e ingresar description con menos de 255 caracteres clic en el botón publicar y mostrar mensaje de validación||
-
 |21|*Crear una página y modificar facebook card, modificar title con menos de 300 caratcteres y description con mas de 300 caracteres:*** Realizar login de la aplicación, clic en Page en el menú de la izquierda, clic en new Page, ingresar title y body correctamente, clic en setting, clic en Facebook card, ingresar title correcto con mas de 300 caracteres e ingresar description con menos de 255 caracteres clic en el botón publicar y mostrar mensaje de validación||
-
-
 |22|*Crear un post correctamente:*** Realizar login de la aplicación, clic en el menú Post, clic new post, crear titulo y body y adjuntar imagen clic en publicar, clic en continuar publicando y final review   ||
-
 |23|*Crear un post con titulo mayor a 255 caracteres:*** Realizar login de la aplicación, clic en el menú Post, clic new post, crear titulo con más de 255 caracteres y body, clic en continuar publicando y mostrar mensaje de validación   ||
 |24|*Crear un post con titulo mayor a 255 caracteres:*** Realizar login de la aplicación, clic en el menú Post, clic new post, crear titulo con más de 255 caracteres y body, clic en continuar publicando y mostrar mensaje de validación   ||
