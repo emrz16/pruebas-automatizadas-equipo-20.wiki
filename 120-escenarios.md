@@ -1,5 +1,9 @@
 ## Escenarios
 | Id escenario | Escenario | Estrategia|
 | ------------- | --------- |-------- |
-| 1  | Realizar login de la aplicación, clic en la opción del menú de la izquierda, Page, luego en el botón new Page, ingresar un titulo de página correcto, ingresar un contenido del cuerpo correcto y publicar, clic en el botón continuar publicando y final review  | data- priori|
-| 2  | Content Cell  ||
+| 1  | ##### Crear página con titulo y cuerpo correctamente: Realizar login de la aplicación, clic en la opción del menú de la izquierda, Page, luego en el botón new Page, ingresar un titulo de página correcto, ingresar un contenido del cuerpo correcto y publicar, clic en el botón continuar publicando y final review  | data- priori|
+| 2  | Realizar login de la aplicación, clic en la opción del menú de la izquierda, Page, luego en el botón new Page, ingresar un titulo de página correcto, ingresar un contenido del cuerpo correcto y adjuntar imagen con extensión correcta y publicar, clic en el botón continuar publicando y final review  ||
+|3|Realizar login de la aplicación, clic en la opción del menú de la izquierda, Page, luego en el botón new Page, ingresar un titulo de página correcto, ingresar un contenido del cuerpo correcto y adjuntar imagen con extensión incorrecta y publicar, clic en el botón continuar publicando y final review ||
+|4|Realizar login de la aplicación, clic en la opción del menú de la izquierda, Page, luego en el botón new Page, ingresar un titulo de página con más de 255 caracteres, ingresar un contenido del cuerpo correcto y adjuntar imagen con extensión correcta y publicar, esperar a que salga el mensaje de validación ||
+|5| ##### Editar página creada: Realizar login de la aplicación, clic en la opción del menú de la izquierda, Page, luego en el botón new Page, ingresar un titulo de página correcto, ingresar un contenido del cuerpo correcto y adjuntar imagen con extensión correctay publicar, clic en el botón continuar publicando y final review ||
+|4|Realizar login de la aplicación, clic en la opción del menú de la izquierda, Page, luego en el botón new Page, ingresar un titulo de página con más de 255 caracteres, ingresar un contenido del cuerpo correcto y adjuntar imagen con extensión correcta y publicar, esperar a que salga el mensaje de validación
