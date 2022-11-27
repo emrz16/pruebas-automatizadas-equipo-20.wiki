@@ -93,4 +93,5 @@
 |90|**"Impersonate" un nuevo miembro:** Realizar login de la aplicación, clic en la opción del menú de la izquierda, clic en Miembros, seleccionar un miembro existente, seleccionar el botón de Settings, seleccionar Impersonate, clic en Copy link. |pool de datos a-priori|
 |91|**Agregar imagen de portada** Realizar login de la aplicación, hacer click en perfil, escoger tu perfil, Hacer click en subir imagen de portada, escoger imagen, guardar cambio|
 |92|**Eliminar imagen de portada** Realizar login de la aplicación, hacer click en perfil, escoger tu perfil, Hacer click en subir imagen de portada, escoger borrar imagen, guardar cambio|
-|93|**Agregar imagen de perfil** Realizar login de la aplicación, hacer click en perfil, escoger tu perfil, Hacer click en subir imagen de portada, escoger borrar imagen, guardar cambio|
+|93|**Agregar imagen de perfil** Realizar login de la aplicación, hacer click en perfil, escoger tu perfil, Hacer click en subir imagen de perfil, escoger image, guardar cambio|
+|94|**Eliminar imagen de perfil** Realizar login de la aplicación, hacer click en perfil, escoger tu perfil, Hacer click en subir imagen de perfil, escoger eliminar imagen, guardar cambio|
