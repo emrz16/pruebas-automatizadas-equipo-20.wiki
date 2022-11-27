@@ -96,4 +96,5 @@
 |93|**Agregar imagen de perfil** Realizar login de la aplicación, hacer click en perfil, escoger tu perfil, Hacer click en subir imagen de perfil, escoger image, guardar cambio|
 |94|**Eliminar imagen de perfil** Realizar login de la aplicación, hacer click en perfil, escoger tu perfil, Hacer click en subir imagen de perfil, escoger eliminar imagen, guardar cambio|
 |95|**LLenar formulario de perfil con un nuevo email** Realizar login de la aplicación, hacer click en perfil, escoger tu perfil, escoger campo email, borrar email, escribir nuevo email, guardar cambio|
-|94|**LLenar formulario de perfil con un nuevo email con formato erroneo** Realizar login de la aplicación, hacer click en perfil, escoger tu perfil, escoger campo email, borrar email, escribir nuevo email erroneo, guardar cambio|
+|96|**LLenar formulario de perfil con un nuevo email con formato erroneo** Realizar login de la aplicación, hacer click en perfil, escoger tu perfil, escoger campo email, borrar email, escribir nuevo email erroneo, guardar cambio|
+|97|**Dejar en blanco nombre en formulario de perfil** Realizar login de la aplicación, hacer click en perfil, escoger tu perfil, escoger campo nombre, borrar nombre, guardar cambio|
