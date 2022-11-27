@@ -98,3 +98,6 @@
 |95|**LLenar formulario de perfil con un nuevo email** Realizar login de la aplicación, hacer click en perfil, escoger tu perfil, escoger campo email, borrar email, escribir nuevo email, guardar cambio|
 |96|**LLenar formulario de perfil con un nuevo email con formato erroneo** Realizar login de la aplicación, hacer click en perfil, escoger tu perfil, escoger campo email, borrar email, escribir nuevo email erroneo, guardar cambio|
 |97|**Dejar en blanco nombre en formulario de perfil** Realizar login de la aplicación, hacer click en perfil, escoger tu perfil, escoger campo nombre, borrar nombre, guardar cambio|
+|98|*Llenar formulario nueva url de perfil de facebook** Realizar login de la aplicación, hacer click en perfil, escoger tu perfil, escoger campo url facebook, borrar campo, escribir nuevo, guardar cambio|
+|99|*Llenar formulario Bio con mas caracteres de los permitidos** Realizar login de la aplicación, hacer click en perfil, escoger tu perfil, escoger campo Bio, llenar con mas de 200 caracteres, guardar cambio|
+|100|*Llenar formulario Bio con loscaracteres de los permitidos** Realizar login de la aplicación, hacer click en perfil, escoger tu perfil, escoger campo Bio, llenar con menos de 200 caracteres, guardar cambio|
