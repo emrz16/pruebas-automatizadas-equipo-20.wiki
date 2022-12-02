@@ -18,7 +18,7 @@ Se seleccionaron 20 escenarios para realizar pruebas tanto con Kraken como con C
 |14| Buscar Miembro |  | |
 |15| Buscar Miembro |  | |
 |16| Buscar Miembro |  | |
-|17| Validar Login Ghost Admin | | |
-|18| Validar Login Ghost Admin |  | |
-|19| Validar Login Ghost Admin |  | |
-|20| Validar Login Ghost Admin |  | |
+|17| Validar Login Ghost Admin | **Login con entrada vacía de e-mail:** Iniciar la aplicación, en la entrada de e-mail dejar la entrada vacía, ingresar la contraseña correcta en la entrada de contraseña, click en Sign in, el Login no es exitoso.| Negativo|
+|18| Validar Login Ghost Admin | **Login con la contraseña incorrecta:** Iniciar la aplicación, en la entrada de e-mail escribir el correo electrónico correcto, en la entrada de contraseña escribir la contraseña incorrecta, click en Sign in, el Login no es exitoso. | Negativo |
+|19| Validar Login Ghost Admin | **Login con formato de e-mail sin dominio:** Iniciar la aplicación, en la entrada de e-mail escribir el correo electrónico sin el dominio, ingresar la contraseña correcta, click en Sign in, el Login no es exitoso. |Negativo |
+|20| Validar Login Ghost Admin | **Login con formato de e-mail sin "@":** Iniciar la aplicación, en la entrada de e-mail escribir el correo electrónico sin el "@", ingresar la contraseña correcta, click en Sign in, el Login no es exitoso.  | Negativo |
