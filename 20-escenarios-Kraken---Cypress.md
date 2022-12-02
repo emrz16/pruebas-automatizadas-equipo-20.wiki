@@ -13,7 +13,7 @@ Se seleccionaron 20 escenarios para realizar pruebas tanto con Kraken como con C
 |9| Validar Panel Admin|  | |
 |10| Validar Panel Admin | | |
 |11| Validar Panel Admin |  | |
-|12| Buscar Miembro |  | |
+|12| Validar Panel Admin |  | |
 |13| Buscar Miembro |  | |
 |14| Buscar Miembro |  | |
 |15| Buscar Miembro |  | |
