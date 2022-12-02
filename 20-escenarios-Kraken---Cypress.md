@@ -14,10 +14,10 @@ Se seleccionaron 20 escenarios para realizar pruebas tanto con Kraken como con C
 |10| Validar Panel Admin | | |
 |11| Validar Panel Admin |  | |
 |12| Validar Panel Admin |  | |
-|13| Buscar Miembro |  | |
-|14| Buscar Miembro |  | |
-|15| Buscar Miembro |  | |
-|16| Buscar Miembro |  | |
+|13| Buscar Miembro | **Buscar miembro por su nombre exitoso:** Realizar login de la aplicación, clic en la opción del menú de la izquierda, clic en Miembros, luego en la barra de búsqueda, escribir el nombre de un miembro existente, se muestra el miembro buscado. | Positivo |
+|14| Buscar Miembro | **Buscar miembro no existente por su nombre:** Realizar login de la aplicación, clic en la opción del menú de la izquierda, clic en Miembros, luego en la barra de búsqueda, escribir el nombre de un miembro no existente, se muestra que el miembro buscado no existe. | Negativo |
+|15| Buscar Miembro | **Buscar miembro por su e-mail exitoso:** Realizar login de la aplicación, clic en la opción del menú de la izquierda, clic en Miembros, luego clic en Filter, luego seleccionar email, clic en Apply Filters, clic en la barra de búsqueda, escribir miembro existente por su email, se muestra el miembro buscado. | Positivo|
+|16| Buscar Miembro | **Buscar miembro no existente por su e-mail:** Realizar login de la aplicación, clic en la opción del menú de la izquierda, clic en Miembros, luego clic en Filter, luego seleccionar email, clic en Apply Filters, clic en la barra de búsqueda, escribir miembro no existente por su email, se muestra que el miembro buscado no existe. | Negativo|
 |17| Validar Login Ghost Admin | **Login con entrada vacía de e-mail:** Iniciar la aplicación, en la entrada de e-mail dejar la entrada vacía, ingresar la contraseña correcta en la entrada de contraseña, click en Sign in, el Login no es exitoso.| Negativo|
 |18| Validar Login Ghost Admin | **Login con la contraseña incorrecta:** Iniciar la aplicación, en la entrada de e-mail escribir el correo electrónico correcto, en la entrada de contraseña escribir la contraseña incorrecta, click en Sign in, el Login no es exitoso. | Negativo |
 |19| Validar Login Ghost Admin | **Login con formato de e-mail sin dominio:** Iniciar la aplicación, en la entrada de e-mail escribir el correo electrónico sin el dominio, ingresar la contraseña correcta, click en Sign in, el Login no es exitoso. |Negativo |
